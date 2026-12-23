@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumar Curry Point</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #3b1607, #a83208, #f39c12);
+            color: white;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.75);
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #ffcc33;
+            font-size: 38px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(
+                rgba(0,0,0,0.55),
+                rgba(0,0,0,0.55)
+            ),
+            url("https://images.unsplash.com/photo-1547592180-85f173990554?w=1600");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h2 {
+            font-size: 48px;
+            color: #ffcc33;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ffcc33;
+            color: black;
+            padding: 13px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .menu {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            color: #ffcc33;
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        .items {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            color: #333;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+            color: #a83208;
+        }
+
+        .price {
+            color: #e67e22;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .contact {
+            background: rgba(0,0,0,0.8);
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #ffcc33;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width:600px) {
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🍛 Kumar Curry Point</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Welcome to Kumar Curry Point</h2>
+    <p>Authentic Taste | Fresh Food | Homemade Flavour</p>
+    <a href="#menu" class="btn">Explore Our Menu</a>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Our Special Menu 🍽️</h2>
+
+    <div class="items">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=500">
+            <h3>Chicken Curry</h3>
+            <p>Delicious spicy chicken curry.</p>
+            <p class="price">₹180</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500">
+            <h3>Chicken Fry</h3>
+            <p>Hot and crispy chicken fry.</p>
+            <p class="price">₹200</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1567337710282-00832b415979?w=500">
+            <h3>Paneer Curry</h3>
+            <p>Rich and tasty paneer curry.</p>
+            <p class="price">₹150</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500">
+            <h3>Mutton Curry</h3>
+            <p>Traditional spicy mutton curry.</p>
+            <p class="price">₹250</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Visit Kumar Curry Point</h2>
+    <p>📍 Address: Your Shop Location</p>
+    <p>📞 Contact: 9876543210</p>
+    <p>⏰ Open: 10 AM - 10 PM</p>
+</section>
+
+<footer>
+    <p>© 2026 Kumar Curry Point | All Rights Reserved</p>
+    <p>Made with ❤️ for Food Lovers</p>
+</footer>
+
+</body>
+</html>
